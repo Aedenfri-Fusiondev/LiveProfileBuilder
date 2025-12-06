@@ -1,0 +1,96 @@
+ h1{
+       font-size: 40px;
+        background: rgba(7, 7, 7, 0.1);
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      font-family: Poppins, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      gap: 50px;
+      color: white;
+    }
+
+    /* Input Section */
+    .main1 {
+      width: 350px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+
+    .main1 h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+
+    .main1 input {
+      width: 96%;
+      padding: 10px;
+      font-size: 14px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+    }
+
+    .main1 button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 10px;
+      background: #ff4f8b;
+      border: none;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .main1 button:hover {
+      background: #ff195e;
+      transform: scale(1.05);
+    }
+
+    /* Profile Preview Box */
+    .main2 {
+      width: 350px;
+      padding: 25px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+
+    .main2 img {
+      width: 180px;
+      height: 180px;
+      border-radius: 20px;
+      object-fit: cover;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .main2 img:hover {
+      transform: scale(1.05);
+    }
+
+    .main2 h2 {
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .main2 h3 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
